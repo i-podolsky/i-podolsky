@@ -9,3 +9,5 @@
 
 ### I have worked with:
 JavaScript, HTML, CSS frameworks, Python, Django, Git
+
+my tg: [@northwatch_0](https://t.me/northwatch_0)
